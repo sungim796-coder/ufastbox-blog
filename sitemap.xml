@@ -1,10 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://blog.ufastbox.com/</loc></url>
- <url><loc>https://blog.ufastbox.com/posts/samsung-ai-glasses-2026.html</loc></url>
-  <url><loc>https://blog.ufastbox.com/posts/ai-studio-website-guide.html</loc></url>
-  <url><loc>https://blog.ufastbox.com/about.html</loc></url>
-  <url><loc>https://blog.ufastbox.com/privacy.html</loc></url>
-  <url><loc>https://blog.ufastbox.com/posts/5000won-plant-5years.html</loc></url>
-  <url><loc>https://blog.ufastbox.com/en/plant-5years.html</loc></url>
+  <url>
+    <loc>https://blog.ufastbox.com/</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/posts/samsung-ai-glasses-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/posts/ai-studio-website-guide.html</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/about.html</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/posts/5000won-plant-5years.html</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/en/plant-5years.html</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/posts/ufastbox-cloudflare-github-ready.html</loc>
+  </url>
 </urlset>
