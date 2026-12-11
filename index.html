@@ -71,4 +71,9 @@
   <a href="https://ufastbox.com/">UFASTBOX 메인 홈페이지</a> · <a href="https://taro.ufastbox.com/">보름이 타로</a><br>
   <span class="utility-links"><a href="/about.html">블로그 소개</a>
     <a href="/privacy.html">개인정보 처리 안내</a></span>© UFASTBOX. All rights reserved.</div></footer>
-  <script>const cards=[...document.querySelectorAll('.post-card-link')];let category='전체';function filter(){let q=document.getElementById('search').value.trim().toLowerCase(),n=0;cards.forEach(c=>{let ok=(category==='전체'||c.dataset.category===category)&&c.textContent.toLowerCase().includes(q);c.hidden=!ok;if(ok)n++});document.getElementById('noresults').hidden=n!==0;}document.getElementById('search').addEventListener('input',filter);document.querySelectorAll('#nav [data-category]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();category=a.dataset.category;document.querySelectorAll('#nav [data-category]').forEach(x=>x.classList.toggle('active',x===a));filter()}));</script></body></html>
+  <script>const cards=[...document.querySelectorAll('.post-card-link')];let category='전체';function filter()
+{let q=document.getElementById('search').value.trim().toLowerCase(),n=0;cards.forEach(c=>
+  {let ok=(category==='전체'||c.dataset.category===category)&&c.textContent.toLowerCase().includes(q);c.hidden=!ok;if(ok)n++})
+  ;document.getElementById('noresults').hidden=n!==0;}document.getElementById('search').addEventListener('input',filter)
+  ;document.querySelectorAll('#nav [data-category]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault()
+  ;category=a.dataset.category;document.querySelectorAll('#nav [data-category]').forEach(x=>x.classList.toggle('active',x===a));filter()}));</script></body></html>
