@@ -1,4 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
+
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://blog.ufastbox.com/</loc>
@@ -24,4 +25,10 @@
   <url>
     <loc>https://blog.ufastbox.com/posts/ufastbox-cloudflare-github-ready.html</loc>
   </url>
+  
+<url>
+  <loc>https://blog.ufastbox.com/posts/chatgpt-blog-writing-7-steps.html</loc>
+  <lastmod>2026-12-11</lastmod>
+</url>
+
 </urlset>
