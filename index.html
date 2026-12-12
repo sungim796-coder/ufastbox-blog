@@ -23,7 +23,26 @@
 
 .post-body{font-size:17px;line-height:1.95;color:#283447}.post-body h2{margin-top:34px;font-size:25px}.post-body p{margin:14px 0}.post-body ul{padding-left:23px}.post-body a{color:#1764c0;text-decoration:underline}.post-body .disclosure{padding:14px;background:#fff5e7;border-radius:10px;font-weight:700}.post-card-link{display:block}.utility-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:12px}
 
+/* 카드 제목과 소개 문구 자동 줄바꿈 */
+#posts .card h3,
+#posts .card p {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: break-word;
+  display: block;
+  -webkit-line-clamp: unset;
+  line-clamp: unset;
+}
 
+#posts .card .content {
+  padding: 20px;
+}
+
+#posts .card .date {
+  margin-top: 12px;
+}
+    
 /* UFASTBOX 카드 이미지 크기 및 3열 배치 통일 */
 #posts {
   display: grid;
