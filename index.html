@@ -23,19 +23,39 @@
 
 .post-body{font-size:17px;line-height:1.95;color:#283447}.post-body h2{margin-top:34px;font-size:25px}.post-body p{margin:14px 0}.post-body ul{padding-left:23px}.post-body a{color:#1764c0;text-decoration:underline}.post-body .disclosure{padding:14px;background:#fff5e7;border-radius:10px;font-weight:700}.post-card-link{display:block}.utility-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:12px}
 
-/* UFASTBOX 블로그 대표 이미지 크기 통일 */
-.card .art {
+
+/* UFASTBOX 카드 이미지 크기 및 3열 배치 통일 */
+#posts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+#posts .card {
+  min-width: 0;
+  overflow: hidden;
+}
+
+#posts .card .art {
   height: 180px;
   overflow: hidden;
   display: block;
+  padding: 0;
 }
 
-.card .art img {
+#posts .card .art img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
+
+@media (max-width: 760px) {
+  #posts {
+    grid-template-columns: 1fr;
+  }
+}
+
 
   </style></head><body>
   
