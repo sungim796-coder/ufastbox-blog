@@ -116,4 +116,7 @@
   {let ok=(category==='전체'||c.dataset.category===category)&&c.textContent.toLowerCase().includes(q);c.style.display=ok?'':'none';if(ok)n++})
   ;document.getElementById('noresults').hidden=n!==0;}document.getElementById('search').addEventListener('input',filter)
   ;document.querySelectorAll('#nav [data-category]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault()
-  ;category=a.dataset.category;document.querySelectorAll('#nav [data-category]').forEach(x=>x.classList.toggle('active',x===a));filter()}));</script></body></html>
+  ;category=a.dataset.category;document.querySelectorAll('#nav [data-category]').forEach(x=>x.classList.toggle('active',x===a));filter()}));
+  const selectedCategory=new URLSearchParams(window.location.search).get('category');if(selectedCategory){const navItem=[...document.querySelectorAll('#nav [data-category]')].find(a=>a.dataset.category===selectedCategory);if(navItem)navItem.click();}
+  </script>
+</body></html>
