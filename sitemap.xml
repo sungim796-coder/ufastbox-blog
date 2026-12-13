@@ -1,8 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://blog.ufastbox.com/</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/posts/winter-indoor-plant-care-7-tips.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/posts/ufastbox-cloudflare-github-ready.html</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/posts/5000won-plant-5years.html</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/en/plant-5years.html</loc>
   </url>
   <url>
     <loc>https://blog.ufastbox.com/posts/samsung-ai-glasses-2026.html</loc>
@@ -17,29 +29,24 @@
     <loc>https://blog.ufastbox.com/privacy.html</loc>
   </url>
   <url>
-    <loc>https://blog.ufastbox.com/posts/5000won-plant-5years.html</loc>
+    <loc>https://blog.ufastbox.com/posts/chatgpt-blog-writing-7-steps.html</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>https://blog.ufastbox.com/en/plant-5years.html</loc>
+    <loc>https://blog.ufastbox.com/posts/retirement-pay-14-days-2026.html</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>https://blog.ufastbox.com/posts/ufastbox-cloudflare-github-ready.html</loc>
+    <loc>https://blog.ufastbox.com/posts/modu-ai-2026.html</loc>
   </url>
-  
-<url>
-  <loc>https://blog.ufastbox.com/posts/chatgpt-blog-writing-7-steps.html</loc>
-  <lastmod>2026-12-11</lastmod>
-</url>
-
-<url>
-  <loc>https://blog.ufastbox.com/posts/winter-indoor-plant-care-7-tips.html</loc>
-  <lastmod>2026-12-11</lastmod>
-</url>
-
-<url>
-  <loc>https://blog.ufastbox.com/posts/retirement-pay-14-days-2026.html</loc>
-  <lastmod>2026-12-11</lastmod>
-</url>
-
-  
+  <url>
+    <loc>https://blog.ufastbox.com/posts/dormant-deposits-guide-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/posts/minox-digital-classic-camera-51-gold</loc>
+  </url>
+  <url>
+    <loc>https://blog.ufastbox.com/posts/water-guide</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
 </urlset>
