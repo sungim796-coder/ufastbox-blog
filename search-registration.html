@@ -1,0 +1,40 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>내 블로그가 검색에 안 뜰 때, 구글과 네이버에 직접 등록한 방법 | UFASTBOX</title><meta name="description" content="Cloudflare Pages 블로그의 소유권 확인부터 사이트맵 제출, 새 글 수집 요청까지 실제 화면으로 살펴봅니다."><link rel="canonical" href="https://blog.ufastbox.com/posts/search-registration"><meta property="og:image" content="https://blog.ufastbox.com/images/search-registration.png"><style>table{border-collapse:collapse;width:100%;font-size:clamp(14px,3vw,17px)}th,td{padding:9px 5px;border-bottom:1px solid #dde5ef;text-align:left}th{background:#edf5ff}article img{max-width:100%;height:auto}*{box-sizing:border-box}
+body{margin:0;background:#f5f7fb;color:#182331;font:16px/1.85 system-ui,"Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header{background:#112b5d;text-align:center;padding:24px 12px 26px;color:white}
+header a{color:inherit;text-decoration:none}
+header a:hover,header a:focus-visible{text-decoration:underline}
+.brand{font-size:20px;font-weight:700;line-height:32px}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 22px;margin-top:15px;line-height:30px}
+article{width:calc(100% - 32px);max-width:914px;margin:34px auto;padding:32px;background:white;border-radius:16px}
+.tag{color:#1764c0;font-size:14px;font-weight:700}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.4;margin:14px 0}
+.meta{font-size:13px;color:#596878}
+aside{margin:16px 0;padding:12px 16px;background:#eef5ff;border-left:4px solid #1764c0;font-weight:700}
+h2{margin-top:2em;line-height:1.5;font-size:1.4em}
+a{color:#1764c0}article>img{display:block;width:100%;border-radius:12px;margin:24px 0}
+footer{font-size:15px;margin-top:45px}a[rel]{display:block;background:#075752;color:white;text-align:center;padding:16px;border-radius:12px}a[rel] img{display:block;margin:0 auto 14px}
+@media(max-width:600px){header{padding:16px 8px}nav{font-size:14px;gap:3px 13px;margin-top:8px}article{width:calc(100% - 20px);padding:18px;margin:16px auto}}figure{margin:26px 0;text-align:center}figure img{display:block;margin:auto;border:1px solid #dee6ef;border-radius:12px;box-sizing:border-box}figure:first-of-type img{width:min(100%,510px)}figcaption{font-size:14px;color:#536781}aside{background:#edf6ff;padding:18px;border-radius:12px}li{margin-bottom:10px}h2{margin-top:42px}</style><style id="uf-links-style">#uf-links{display:flex;align-items:center;justify-content:space-between;background:#104f47;padding:0 max(16px,calc((100% - 1006px)/2));gap:6px;flex-wrap:wrap}#uf-links a{display:inline-flex;align-items:center;gap:7px;min-height:46px;color:white;font:700 15px/1.4 system-ui,sans-serif;text-decoration:none}#uf-links a:hover{text-decoration:underline}#uf-links a:focus-visible{outline:2px solid #fff;outline-offset:-2px}</style></head>
+<body><div id="uf-links" role="navigation" aria-label="UFASTBOX"><a href="https://ufastbox.com/"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></svg>UFASTBOX 홈</a><a href="https://ufastbox.com/services">서비스 →</a></div><header><a class="brand" href="/">UFASTBOX | 일상과 이야기</a><nav aria-label="블로그 메뉴"><a href="/">블로그 홈</a><a href="/?category=%EC%A0%84%EC%B2%B4">전체</a><a href="/?category=%EC%9D%B8%EA%B8%B0%20%EC%9D%B4%EC%8A%88">인기 이슈</a><a href="/?category=%EC%83%9D%ED%99%9C%EC%A0%95%EB%B3%B4">생활정보</a><a href="/?category=AI%C2%B7IT">AI·IT</a><a href="/?category=%EC%83%81%ED%92%88%20%EB%A6%AC%EB%B7%B0">상품 리뷰</a><a href="/shop">추천 상품</a></nav></header><main><article><div class="tag">AI·IT</div><h1>내 블로그가 검색에 안 뜰 때, 구글과 네이버에 직접 등록한 방법</h1><div class="meta">2026-12-13 · UFASTBOX</div><p>오늘 네이버 서치어드바이저에서 제 블로그 주소 네 개를 확인했습니다. 그런데 목록 위에 적힌 말이 눈에 들어왔습니다. <strong>‘수집 요청 내역’</strong>이었습니다. 네 글이 검색에 나온다는 뜻일까요?</p>
+<figure><img src="/images/search-registration.png" alt="내 블로그, 왜 검색이 안 될까? 구글·네이버 검색 등록 방법"></figure>
+<p>목록에 남은 건 제가 수집을 요청한 기록입니다. 실제 검색에 나오는지 확인하려면 한 단계 더 살펴봐야 합니다. 제가 직접 운영하는 <strong>blog.ufastbox.com</strong>을 예로 들어 어디까지 확인했는지 정리했습니다.</p>
+<h2>먼저 주소부터 구분했습니다</h2>
+<p>저는 네이버 블로그와 Cloudflare Pages로 만든 독립 블로그를 함께 운영합니다. 이번에 등록한 사이트는 직접 파일을 올릴 수 있는 독립 블로그입니다. 같은 UFASTBOX 이름을 쓰더라도 두 블로그의 주소는 다릅니다.</p>
+<h2>1. 구글에서 사이트와 개별 글 확인하기</h2>
+<ol><li><a href="https://search.google.com/search-console">구글 서치콘솔</a>에서 속성을 추가하고 URL 접두어에 <code>https://blog.ufastbox.com/</code>을 입력했습니다.</li><li>소유권 확인용 HTML 파일을 GitHub 저장소의 index.html 옆에 올리고 배포 후 인증했습니다.</li><li>사이트맵 메뉴에서 주소 앞부분이 이미 표시된 입력칸에 <code>sitemap.xml</code>을 입력했습니다.</li><li>새 글은 상단 URL 검사창에 글 전체 주소를 붙여 넣어 확인했습니다. 아직 등록되지 않았다면 색인 생성 요청을 할 수 있습니다.</li></ol>
+<h2>2. 네이버 소유 확인에서 놓치기 쉬운 단계</h2>
+<p><a href="https://searchadvisor.naver.com/">네이버 서치어드바이저</a>의 웹마스터 도구에서 사이트 주소를 등록하고 HTML 파일 업로드를 선택했습니다. 여기서 받은 네이버 인증 파일은 구글 인증 파일과 별개입니다.</p>
+<p>GitHub에서 <b>Add file → Upload files</b>를 눌러 파일을 올린 뒤 <b>Commit changes</b>로 저장했습니다. 인증 파일은 posts나 images 폴더에 넣지 않고 index.html과 같은 위치에 두었습니다.</p>
+<aside><b>소유 확인이 안 된다면</b><br>Cloudflare Pages 배포가 끝난 뒤 네이버가 안내한 인증 파일 주소를 새 탭에서 열어 보세요. 홈페이지가 대신 보이거나 404 오류가 뜨면 파일 이름과 업로드 위치부터 확인하세요.</aside>
+<h2>3. 사이트맵과 RSS 제출하기</h2>
+<p>소유 확인 후 <b>요청 → 사이트맵 제출</b>에서 아래 주소를 등록했습니다. 화면 아래 제출된 사이트맵 목록에 파일명과 등록일이 나타났습니다.</p>
+<a href="https://blog.ufastbox.com/sitemap.xml">https://blog.ufastbox.com/sitemap.xml</a>
+<figure><img loading="lazy" src="/images/search-sitemap.webp" alt="네이버 제출된 사이트맵 목록에 sitemap.xml과 등록일이 표시된 화면"><figcaption>제출한 파일은 입력칸 아래 목록에서 확인했습니다.</figcaption></figure>
+<p>이어서 <b>요청 → RSS 제출</b>에 <a href="https://blog.ufastbox.com/rss.xml">https://blog.ufastbox.com/rss.xml</a>을 입력했습니다. 사이트맵에는 블로그의 페이지 주소를, RSS에는 최근 글의 제목과 본문을 담았습니다. 다른 사이트에서 따라 하실 때는 본인 사이트에서 실제로 열리는 파일 주소를 사용하세요.</p>
+<h2>4. 새 글 한 편을 추가했을 때</h2>
+<p>처음에는 홈페이지와 공휴일 글, 생수 보관 글을 요청했습니다. 이후 휴대폰 중복 사진 정리 글을 발행하고 <b>요청 → 웹 페이지 수집</b>에 <a href="https://blog.ufastbox.com/posts/duplicate-photos">해당 글의 주소</a>를 입력했습니다.</p>
+<figure><img loading="lazy" src="/images/search-crawl.webp" alt="네이버 수집 요청 내역에 홈페이지와 개별 글 세 건이 표시된 화면"><figcaption>맨 위의 /posts/duplicate-photos가 새로 요청한 글입니다. 총 네 건 중 한 건은 홈페이지입니다.</figcaption></figure>
+<h2>검색이 안 될 때 제가 확인하는 순서</h2>
+<ul><li><strong>글 주소가 열리지 않으면</strong> 배포 완료 여부와 파일 경로를 먼저 봅니다.</li><li><strong>글은 열리는데 사이트맵에 없으면</strong> 사이트맵에 글 주소를 추가하고 홈페이지에서도 글로 이동할 수 있게 연결합니다.</li><li><strong>요청 기록만 있다면</strong> 구글 URL 검사에서 색인 상태를 확인하고 네이버에서는 수집 관련 리포트를 살펴봅니다.</li></ul>
+<p>이번 작업으로 확인한 것은 사이트 소유권과 제출 기록입니다. 실제 검색 노출 시점과 순위는 아직 알 수 없습니다. 앞으로는 글을 올린 날짜와 처음 검색 유입이 생긴 날짜를 따로 기록해 보려고 합니다.</p>
+<aside>함께 읽으면 좋은 글<br><a href="https://blog.ufastbox.com/posts/ufastbox-cloudflare-github-ready">GitHub와 Cloudflare Pages로 UFASTBOX 블로그 만들기 →</a></aside>
+<p>공식 도움말 · <a href="https://developers.google.com/search/help/crawling-index-faq?hl=ko">구글 크롤링 및 색인 FAQ</a> · <a href="https://searchadvisor.naver.com/guide/faq-start-register">네이버 사이트 등록 안내</a></p><p><a href="/">최신 글 보기</a></p></article></main></body></html>
