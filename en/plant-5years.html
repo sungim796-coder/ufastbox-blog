@@ -31,7 +31,27 @@
 #ufcats a{color:#17473f;background:#edf4f1;font:600 14px/1.4 system-ui,sans-serif;text-decoration:none;padding:9px 13px;border:0;border-radius:20px}
 #ufcats a:hover,#ufcats a.active{background:#104f47;color:#fff}
 @media(max-width:640px){#ufbar{padding:0 12px}#ufbar>div{gap:3px;height:58px}#ufbar a{font-size:14px;padding:0 6px}#ufbar a:first-child{font-size:17px}#ufbar a:first-child:before{width:10px;height:10px;margin-right:7px}#ufcats>div{display:grid;grid-template-columns:repeat(3,1fr)}#ufcats a{text-align:center;padding:10px 0;font-size:13px}}
-</style><style id="uf-layout">body{margin:0;background:#faf9f4}#ufbar,#ufcats{padding-inline:16px;box-sizing:border-box;width:100%}#ufbar>div,#ufcats>div{width:100%;max-width:1006px;margin-inline:auto;padding:0}#ufbar a:not([aria-current]){box-shadow:none}#ufbar a:hover{color:#a34223}#ufbar a[aria-current]{box-shadow:inset 0 -3px #d55b32}#ufcats a{display:flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box}#ufcats a.active{background:#104f47;color:white}@media(max-width:350px){#ufbar a{padding-inline:4px;font-size:13px}#ufbar a:first-child{font-size:16px}}body{color:#203c39}body main,body main.wrap{box-sizing:border-box;width:calc(100% - 32px);max-width:1006px;margin-inline:auto;padding-inline:0}body main h1{color:#143b38;overflow-wrap:anywhere}body main img{max-width:100%}body main table{overflow-wrap:anywhere}body main,body main.wrap{margin-block:clamp(16px,3vw,32px);padding:clamp(16px,calc(12vw - 65px),76px);padding-block:clamp(22px,4vw,40px);background:white;border:0;box-shadow:0 0 0 1px #e4e7df;border-radius:16px;overflow-wrap:anywhere}body main>article,body main .wrap,body main .wrap>article,body main #article{box-sizing:border-box;width:100%;max-width:none;margin:0;padding:0;box-shadow:none;border:0}body main h1{word-break:keep-all;text-wrap:pretty}</style></head>
+</style><style id="uf-layout">body{margin:0;background:#faf9f4}#ufbar,#ufcats{padding-inline:16px;box-sizing:border-box;width:100%}#ufbar>div,#ufcats>div{width:100%;max-width:1006px;margin-inline:auto;padding:0}#ufbar a:not([aria-current]){box-shadow:none}#ufbar a:hover{color:#a34223}#ufbar a[aria-current]{box-shadow:inset 0 -3px #d55b32}#ufcats a{display:flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box}#ufcats a.active{background:#104f47;color:white}@media(max-width:350px){#ufbar a{padding-inline:4px;font-size:13px}#ufbar a:first-child{font-size:16px}}body{color:#203c39}body main,body main.wrap{box-sizing:border-box;width:calc(100% - 32px);max-width:1006px;margin-inline:auto;padding-inline:0}body main h1{color:#143b38;overflow-wrap:anywhere}body main img{max-width:100%}body main table{overflow-wrap:anywhere}body main,body main.wrap{margin-block:clamp(16px,3vw,32px);padding:clamp(16px,calc(12vw - 65px),76px);padding-block:clamp(22px,4vw,40px);background:white;border:0;box-shadow:0 0 0 1px #e4e7df;border-radius:16px;overflow-wrap:anywhere}body main>article,body main .wrap,body main .wrap>article,body main #article{box-sizing:border-box;width:100%;max-width:none;margin:0;padding:0;box-shadow:none;border:0}body main h1{word-break:keep-all;text-wrap:pretty}</style><style>
+#ufend,#ufend *{box-sizing:border-box;font-family:system-ui,"Malgun Gothic",sans-serif;letter-spacing:normal;text-align:left;line-height:1.5}
+#ufend{display:block;background:#f0f4ef;color:#153e3c;margin:36px 0 0;padding:18px 16px calc(14px + env(safe-area-inset-bottom));border-top:1px solid #d5dfd6;width:100%;font-size:14px}
+#ufend>div{margin:auto;max-width:1006px}
+#ufend .rowuf{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 18px}
+#ufend .rowuf+div{border-top:1px solid #d5dfd6;margin-top:10px;padding-top:8px}
+#ufend a{display:inline-flex;align-items:center;min-height:44px;color:#174b43;text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}
+#ufend a:hover,#ufend a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+#ufend .markuf{font-size:19px;letter-spacing:-.6px;font-weight:800;gap:9px}
+#ufend .markuf:before{content:"";background:#d55b32;width:11px;height:11px;margin-left:3px;transform:rotate(45deg)}
+#ufend .linksuf{display:flex;flex-wrap:wrap;gap:0 22px;align-items:center}
+#ufend .linksuf a{justify-content:center;min-width:44px}
+#ufend .legaluf a,#ufend small{font-size:13px;color:#455e57}
+#ufend .upuf{border:1px solid #bdcfc5;background:white;padding:0 14px;border-radius:24px}
+@media(max-width:650px){#ufend .linksuf{gap:0 12px}#ufend .rowuf:first-child .linksuf{width:100%;justify-content:space-between}#ufend .upuf{padding:0 10px}#ufend small{margin:6px 0}#ufend{margin-top:24px;padding-top:10px}}
+body main .notice{margin-top:28px;padding:18px;background:#edf4ef;border-radius:14px;font:14px/1.75 system-ui;color:#37554d;word-break:keep-all;overflow-wrap:anywhere}
+.ufnote{display:block;width:min(1006px,100%);margin:22px auto 0;padding:16px;color:#445952;background:#f1f5f1;font-size:14px;line-height:1.8;border-radius:12px;overflow-wrap:anywhere}
+body>.ufnote{width:min(1006px,100% - 32px)}.ufnote a{color:#104f47}
+#root footer>div>div:first-child{display:none}#root footer{padding-block:12px;background:transparent}
+.site-footer .footer-bottom{font-size:14px;line-height:1.75;flex-wrap:wrap}
+</style></head>
 <body><div id="ufbar" role="navigation" aria-label="UFASTBOX"><div><a href="https://ufastbox.com/" aria-label="UFASTBOX 홈">UFASTBOX</a><a href="https://ufastbox.com/">홈</a><a href="https://blog.ufastbox.com/" aria-current="location">블로그</a><a href="https://ufastbox.com/services">서비스</a></div></div>
   
 <div id="ufcats" role="navigation" aria-label="블로그 분류"><div id="nav"><a href="/?category=%EC%A0%84%EC%B2%B4" data-category="전체">전체</a><a href="/?category=%EC%9D%B8%EA%B8%B0%20%EC%9D%B4%EC%8A%88" data-category="인기 이슈">인기 이슈</a><a href="/?category=%EC%83%9D%ED%99%9C%EC%A0%95%EB%B3%B4" data-category="생활정보">생활정보</a><a href="/?category=AI%C2%B7IT" data-category="AI·IT">AI·IT</a><a href="/?category=%EC%83%81%ED%92%88%20%EB%A6%AC%EB%B7%B0" data-category="상품 리뷰">상품 리뷰</a><a href="/shop">추천 상품</a></div></div>
@@ -63,6 +83,9 @@
 <p><strong>Have you ever kept a plant for many years?</strong> I'd love to hear about the little things you've watched grow over time.</p>
 <div class="links"><p>Read the original story in Korean: <a href="https://blog.ufastbox.com/posts/5000won-plant-5years.html">5,000원짜리 식물이 5년을 버텼다</a></p><p><a href="/">Back to the UFASTBOX blog</a></p></div>
 </main>
-<footer>© 2026 UFASTBOX. Original photographs and personal observations.</footer>
-</body>
+<div class="ufnote">© 2026 UFASTBOX. Original photographs and personal observations.</div>
+<div id="ufend" role="contentinfo" lang="ko"><div>
+ <div class="rowuf"><a class="markuf" href="https://ufastbox.com/">UFASTBOX</a><div class="linksuf"><a href="https://ufastbox.com/">홈</a><a href="https://blog.ufastbox.com/">블로그</a><a href="https://ufastbox.com/services">서비스</a><a class="upuf" href="#ufbar">맨 위로 ↑</a></div></div>
+ <div class="rowuf"><div class="linksuf"><a href="https://ufastbox.com/about">소개와 문의</a><a href="https://blog.ufastbox.com/about">블로그 소개</a><a href="https://blog.ufastbox.com/privacy">개인정보처리방침</a></div><small>© UFASTBOX</small></div>
+ </div></div></body>
 </html>
