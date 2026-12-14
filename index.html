@@ -76,17 +76,23 @@
 }
 
 
-  </style><style id="uf-links-style">#uf-links{display:flex;align-items:center;justify-content:space-between;background:#104f47;padding:0 max(16px,calc((100% - 1006px)/2));gap:6px;flex-wrap:wrap}#uf-links a{display:inline-flex;align-items:center;gap:7px;min-height:46px;color:white;font:700 15px/1.4 system-ui,sans-serif;text-decoration:none}#uf-links a:hover{text-decoration:underline}#uf-links a:focus-visible{outline:2px solid #fff;outline-offset:-2px}</style></head><body><div id="uf-links" role="navigation" aria-label="UFASTBOX"><a href="https://ufastbox.com/"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></svg>UFASTBOX 홈</a><a href="https://ufastbox.com/services">서비스 →</a></div>
+  </style><style id="uf-style">
+#ufbar,#ufbar *{box-sizing:border-box;margin:0;font-family:system-ui,"Malgun Gothic",sans-serif;line-height:1.3;letter-spacing:normal;text-decoration:none;white-space:nowrap}
+#ufbar{display:block;background:#faf9f4;color:#143b38;border-bottom:1px solid #dedfd7;padding:0 16px;width:100%}
+#ufbar>div{display:flex;align-items:center;max-width:1006px;margin:auto;height:72px;gap:16px}
+#ufbar a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-size:16px;font-weight:650;color:#134c44;border:0;background:none;border-radius:0;padding:0 9px;min-width:42px}
+#ufbar a:first-child{margin-right:auto;font-size:22px;letter-spacing:-.7px;padding:0;font-weight:850;color:#153e3c}
+#ufbar a:first-child:before{content:"";background:#d55b32;transform:rotate(45deg);width:13px;height:13px;margin:0 10px 0 3px}
+#ufbar a[aria-current],#ufbar a:hover{box-shadow:inset 0 -3px #d55b32}
+#ufbar a:focus-visible,#ufcats a:focus-visible{outline:2px solid #ce592b}
+#ufcats{background:#fff;border-bottom:1px solid #e4e7e4;padding:9px 14px}
+#ufcats>div{max-width:1006px;margin:auto;display:flex;flex-wrap:wrap;gap:5px}
+#ufcats a{color:#17473f;background:#edf4f1;font:600 14px/1.4 system-ui,sans-serif;text-decoration:none;padding:9px 13px;border:0;border-radius:20px}
+#ufcats a:hover,#ufcats a.active{background:#104f47;color:#fff}
+@media(max-width:640px){#ufbar{padding:0 12px}#ufbar>div{gap:3px;height:58px}#ufbar a{font-size:14px;padding:0 6px}#ufbar a:first-child{font-size:17px}#ufbar a:first-child:before{width:10px;height:10px;margin-right:7px}#ufcats>div{display:grid;grid-template-columns:repeat(3,1fr)}#ufcats a{text-align:center;padding:10px 0;font-size:13px}}
+</style></head><body><div id="ufbar" role="navigation" aria-label="UFASTBOX"><div><a href="https://ufastbox.com/" aria-label="UFASTBOX 홈">UFASTBOX</a><a href="https://ufastbox.com/">홈</a><a href="https://blog.ufastbox.com/" aria-current="location">블로그</a><a href="https://ufastbox.com/services">서비스</a></div></div>
   
-  <header><div class="wrap"><div class="top"><a class="brand" href="/">
-    
-    <img src="/images/boreumi-logo.png" alt="보름이 로고"
-style="width:55px;height:55px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:10px">
-UFASTBOX <small>블로그</small>
-  
-  </a><small>일상에 도움이 되는 정보</small></div><nav id="nav">
-    <a href="#all" class="active" data-category="전체">전체</a><a href="#issue" data-category="인기 이슈">인기 이슈</a><a href="#life" data-category="생활정보">생활정보</a><a href="#ai" data-category="AI·IT">AI·IT</a>
-    <a href="#review" data-category="상품 리뷰">상품 리뷰</a><a href="/shop">추천 상품</a></nav></div></header>
+  <div id="ufcats" role="navigation" aria-label="블로그 분류"><div id="nav"><a href="#all" data-category="전체" class="active">전체</a><a href="#issue" data-category="인기 이슈">인기 이슈</a><a href="#life" data-category="생활정보">생활정보</a><a href="#ai" data-category="AI·IT">AI·IT</a><a href="#review" data-category="상품 리뷰">상품 리뷰</a><a href="/shop">추천 상품</a></div></div>
   
   <main class="wrap"><div id="home"><section class="hero"><h1>궁금한 정보를 쉽고 정확하게.</h1><p>화제가 되는 소식부터 생활에 유용한 팁, AI 활용법과 상품 리뷰까지.<br>UFASTBOX에서 한눈에 확인하세요.</p>
   </section><div class="section"><h2>최신 글</h2><input class="search" id="search" type="search" placeholder="제목 또는 내용 검색" aria-label="블로그 글 검색"></div>
