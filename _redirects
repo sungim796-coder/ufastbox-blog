@@ -33,3 +33,11 @@
 /shop /?category=%EC%83%9D%ED%99%9C%EC%A0%95%EB%B3%B4 301
 /shop.html /?category=%EC%83%9D%ED%99%9C%EC%A0%95%EB%B3%B4 301
 /shop/ /?category=%EC%83%9D%ED%99%9C%EC%A0%95%EB%B3%B4 301
+
+/posts/moadap-intro / 302
+/posts/moadap-intro.html / 302
+/posts/moadap-intro/ / 302
+
+/posts/moadap-intro / 302
+/posts/moadap-intro.html / 302
+/posts/moadap-intro/ / 302

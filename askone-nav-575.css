@@ -27,3 +27,7 @@ html{scroll-padding-top:126px}
 #ufbar{isolation:isolate}
 @media print{#ufbar{position:static}}
 html{--uf-top:73px}@media(max-width:680px){html{--uf-top:107px}}
+
+#ufbar a.asknav{display:none!important}#ufbar>div>a:first-child{margin-right:auto}@media(max-width:680px){html{--uf-top:60px;scroll-padding-top:64px}}
+
+#ufbar a.asknav{display:none!important}#ufbar>div>a:first-child{margin-right:auto}@media(max-width:680px){html{--uf-top:60px;scroll-padding-top:64px}}
