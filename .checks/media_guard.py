@@ -34,7 +34,7 @@ def remote(root):
 
 def download(url, target):
     host = urlsplit(url).hostname or ''
-    if not (url.startswith('https://') and (host.endswith('.pstatic.net') or host == 'apis.naver.com')):
+    if not (url.startswith('https://') and (host.endswith('.pstatic.net') or host.endswith('-naver-vod.akamaized.net') or host == 'apis.naver.com')):
         raise ValueError('확인할 수 없는 외부 미디어')
     cmd = ['curl','-fsS','--retry','2','--max-time','50','--max-filesize','200000000',
            '-o',str(target),url]
