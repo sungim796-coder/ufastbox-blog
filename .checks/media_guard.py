@@ -10,8 +10,6 @@ from urllib.parse import urlencode, urljoin, urlsplit, unquote
 import imageio_ffmpeg
 from PIL import Image, ImageChops, ImageOps, ImageStat
 
-PAIR = {'posts/5000won-plant-5years.html', 'en/plant-5years.html'}
-SHARED = {'images/plant-5years-main.jpg','images/plant-5000won.jpg','images/plant-roots-50cm.jpg'}  # existing translations
 
 
 def photos(root):
@@ -115,7 +113,7 @@ def check_media(home, external, parse):
             local.setdefault((kind,url),set()).add(post)
     seen=[]
     for item,posts in local.items():
-        if len(posts)>1 and not (posts==PAIR and item[1] in SHARED):
+        if len(posts) > 1:
             raise SystemExit('미디어 경로 중복 '+str(sorted(posts)))
         sig = read(item)
         for other, old in seen:
