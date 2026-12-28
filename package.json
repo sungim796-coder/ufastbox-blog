@@ -1,8 +1,0 @@
-{
-  "name": "ufastbox-blog",
-  "private": true,
-  "scripts": {
-    "postinstall": "if [ \"$CF_PAGES\" = 1 ]; then bash .checks/build.sh; fi",
-    "build": "bash .checks/build.sh"
-  }
-}

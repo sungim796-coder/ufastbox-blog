@@ -46,7 +46,7 @@ def naver(entry):
 
 
 def body_text(root):
-    for node in root.select('h1,nav,footer,script,style,aside,figcaption,.meta,.tag,.linksuf,'
+    for node in root.select('h1,nav,footer,script,style,aside,figcaption,.meta,.tag,.tags,.eyebrow,.byline,.linksuf,'
                             '.se-image,.se-video,.se-sticker,.se-oglink,.se-module-image'):
         node.decompose()
     return root.get_text()
