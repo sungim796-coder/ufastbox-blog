@@ -1,4 +1,5 @@
-"""Compare public text only. Never publish a partial scan."""
+"""Compare public articles and media. Never publish a partial scan."""
+import media_guard
 import concurrent.futures as futures
 import re
 import subprocess
@@ -42,7 +43,8 @@ def naver(entry):
     if not body:
         raise ValueError('네이버 본문 확인 불가 ' + key)
     heading = doc.select_one('.se-title-text')
-    return ('naver/' + key, [title, heading.get_text() if heading else title], body_text(body))
+    refs = list(media_guard.remote(body))
+    return ('naver/' + key, [title, heading.get_text() if heading else title], body_text(body), refs)
 
 
 def body_text(root):
@@ -91,7 +93,8 @@ def check():
     entries = listing()
     with futures.ThreadPoolExecutor(4) as pool:
         external = list(pool.map(naver, entries.items()))
-    compare(home, external)
+    compare(home, [r[:3] for r in external])
+    media_guard.check_media(home, external, parse)
     print(f'검수 통과 홈페이지 {len(home)} / 네이버 {len(external)}')
 
 

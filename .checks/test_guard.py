@@ -14,5 +14,23 @@ class Cases(TestCase):
         with self.assertRaises(ValueError):
             compare([('new',['새 제목'],'')], [])
 
+    def test_media(self):
+        from media_guard import signature, same, Path, Image, frames
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as tmp:
+            p=Path(tmp)/'sample.png'
+            image=Image.new('RGB',(200,100),'green')
+            image.save(p)
+            original=signature(p,False)
+            image.resize((100,50)).save(p)
+            self.assertTrue(same(original,signature(p,False)))
+            Image.new('RGB',(100,50),'navy').save(p)
+            self.assertFalse(same(original,signature(p,False)))
+            a=Image.new('RGB',(48,144),'green')
+            b=a.copy()
+            self.assertTrue(same((b'1',a,None),(b'2',b,None)))
+            b.paste('navy',(0,48,48,144))
+            self.assertFalse(same((b'1',a,None),(b'2',b,None)))
+
 if __name__ == '__main__':
     main()
