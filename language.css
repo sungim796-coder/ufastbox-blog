@@ -14,3 +14,20 @@ html[lang=en] #ufbar .asknav span{overflow:hidden;text-overflow:ellipsis;min-wid
 @media(max-width:680px){#ufbar>div{gap:4px 7px}#ufbar .uf-lang{order:4}#ufbar .uf-lang a,#ufbar .uf-lang a:first-child{min-width:29px;font-size:11px;padding:0 5px;min-height:34px}html[lang=en] #ufbar>div>a:first-child{font-size:16px}html[lang=en] #ufbar>div>a:not(.asknav):not(:first-child){font-size:13px;padding-inline:4px}}
 @media(max-width:375px){#ufbar>div{gap:3px 4px}#ufbar>div>a:not(.asknav){padding-inline:3px;min-width:0}#ufbar .uf-lang a,#ufbar .uf-lang a:first-child{min-width:25px;padding:0 3px}html[lang=en] #ufbar>div>a:first-child{font-size:14px}}
 .language-note{font:14px/1.5 system-ui,sans-serif;color:#506861;margin:0 0 16px}
+
+/* Separate, rectangular touch targets inside the rounded language switch. */
+@media (max-width:680px), (pointer:coarse) {
+  #ufbar .uf-lang {gap:4px;border-radius:26px}
+  #ufbar .uf-lang a[lang] {
+    position:relative;
+    min-width:44px;
+    min-height:44px;
+    border-radius:50%;
+    touch-action:manipulation;
+  }
+  #ufbar .uf-lang a[lang]::after {
+    content:"";
+    position:absolute;
+    inset:0;
+  }
+}
