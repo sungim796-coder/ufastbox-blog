@@ -1,0 +1,16 @@
+/* UFASTBOX site language navigation. Existing AI widget styles are untouched. */
+#ufbar .uf-lang{display:inline-flex;align-items:center;gap:2px;border:1px solid #c2d5cc;border-radius:24px;padding:2px;flex:none;white-space:nowrap;background:#fff}
+#ufbar .uf-lang a,#ufbar .uf-lang a:first-child{display:inline-flex;min-width:33px;min-height:36px;padding:0 7px;margin:0;border:0;border-radius:20px;box-shadow:none;font:700 12px/1 system-ui,sans-serif;letter-spacing:0;color:#174b43}
+#ufbar .uf-lang a:first-child:before{display:none;content:none}
+#ufbar .uf-lang a[aria-current="true"]{background:#104f47;color:#fff;box-shadow:none}
+#ufbar .uf-lang a:hover{background:#e5eee8;color:#174b43}
+#ufbar .uf-lang a[aria-current="true"]:hover{background:#104f47;color:#fff}
+#ufbar .uf-lang a:focus-visible{outline:2px solid #ce592b;outline-offset:2px}
+html[lang=en] body{word-break:normal}
+html[lang=en] #ufbar>div>a:not(.asknav){font-size:14px}
+html[lang=en] #ufbar>div>a:first-child{font-size:20px}
+html[lang=en] #ufbar .asknav span{overflow:hidden;text-overflow:ellipsis;min-width:0}
+@media(max-width:1000px) and (min-width:681px){#ufbar>div{gap:7px}#ufbar a.asknav{width:36%;min-width:0}#ufbar .asknav span{display:none}}
+@media(max-width:680px){#ufbar>div{gap:4px 7px}#ufbar .uf-lang{order:4}#ufbar .uf-lang a,#ufbar .uf-lang a:first-child{min-width:29px;font-size:11px;padding:0 5px;min-height:34px}html[lang=en] #ufbar>div>a:first-child{font-size:16px}html[lang=en] #ufbar>div>a:not(.asknav):not(:first-child){font-size:13px;padding-inline:4px}}
+@media(max-width:375px){#ufbar>div{gap:3px 4px}#ufbar>div>a:not(.asknav){padding-inline:3px;min-width:0}#ufbar .uf-lang a,#ufbar .uf-lang a:first-child{min-width:25px;padding:0 3px}html[lang=en] #ufbar>div>a:first-child{font-size:14px}}
+.language-note{font:14px/1.5 system-ui,sans-serif;color:#506861;margin:0 0 16px}

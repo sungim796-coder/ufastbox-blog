@@ -1,0 +1,8 @@
+#ufbar>div>a:first-child{margin-right:auto}
+#ufbar .kn-link{white-space:nowrap}
+@media(max-width:680px){
+ #ufbar>div{display:grid;grid-template-columns:repeat(4,auto);gap:0;height:auto;padding:3px 0;justify-content:stretch}
+ #ufbar>div>a:first-child{grid-column:1/4;grid-row:1}
+ #ufbar>div>.uf-lang{grid-column:4;grid-row:1;justify-self:end}
+ #ufbar>div>a:not(:first-child){padding:0 3px;letter-spacing:-.4px}
+}
